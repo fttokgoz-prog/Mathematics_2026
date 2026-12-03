@@ -32,8 +32,10 @@ $$
 \vec{AB}=(0-1,1-0,0-0)
 $$
 
+Therefore:
+
 $$
-\boxed{\vec{AB}=(-1,1,0)}
+\vec{AB}=(-1,1,0)
 $$
 
 Similarly:
@@ -46,8 +48,10 @@ $$
 \vec{AC}=(0-1,0-0,1-0)
 $$
 
+Therefore:
+
 $$
-\boxed{\vec{AC}=(-1,0,1)}
+\vec{AC}=(-1,0,1)
 $$
 
 ### Step 2: Calculate the cross product
@@ -72,10 +76,76 @@ $$
 Expanding the determinant:
 
 $$
-\vec{n}=i(1\cdot1-0\cdot0)
+\vec{n}
+=i(1\cdot1-0\cdot0)
 -j((-1)\cdot1-0\cdot(-1))
 +k((-1)\cdot0-1\cdot(-1))
 $$
 
+Simplifying:
+
 $$
-\vec{n}=(1,1
+\vec{n}=i+j+k
+$$
+
+Therefore, the normal vector is:
+
+$$
+n=(1,1,1)
+$$
+
+### Step 3: Find the plane equation
+
+Using the point-normal equation with point A = (1, 0, 0):
+
+$$
+(x-1)+y+z=0
+$$
+
+Simplifying:
+
+$$
+x-1+y+z=0
+$$
+
+Therefore, the equation of the plane is:
+
+$$
+x+y+z=1
+$$
+
+### Step 4: Check all three points
+
+For A = (1, 0, 0):
+
+$$
+1+0+0=1
+$$
+
+For B = (0, 1, 0):
+
+$$
+0+1+0=1
+$$
+
+For C = (0, 0, 1):
+
+$$
+0+0+1=1
+$$
+
+All three points satisfy the plane equation.
+
+### Final Answer
+
+Normal vector:
+
+$$
+n=(1,1,1)
+$$
+
+Plane equation:
+
+$$
+x+y+z=1
+$$
