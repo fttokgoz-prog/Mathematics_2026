@@ -1,5 +1,5 @@
 
-# Exercise 14. A 0 / 0 Limit with Trigonometry
+# Exercise 14 - A Zero-over-Zero Limit with Trigonometry
 
 ## Question
 
@@ -46,7 +46,7 @@ This is an indeterminate form, so we need to simplify the expression.
 We use the following trigonometric identity:
 
 $$
-1-\cos x=2\sin^2\frac{x}{2}
+1-\cos x=2\sin^2\left(\frac{x}{2}\right)
 $$
 
 Substituting this identity into the original expression:
@@ -70,7 +70,8 @@ We multiply and divide by 2 inside the fraction:
 $$
 =2\lim_{x\to 0}
 \left(
-\frac{1}{2}\cdot
+\frac{1}{2}
+\cdot
 \frac{\sin(x/2)}{x/2}
 \right)^2
 $$
@@ -113,7 +114,7 @@ $$
 The indeterminate form can be simplified using the trigonometric identity:
 
 $$
-1-\cos x=2\sin^2\frac{x}{2}
+1-\cos x=2\sin^2\left(\frac{x}{2}\right)
 $$
 
 After this transformation, the expression becomes the fundamental trigonometric limit.
@@ -133,6 +134,6 @@ $$
 }
 $$
 
-The result is obtained by using the identity 1 - cos x = 2sin²(x/2) and the fundamental trigonometric limit.
+The result is obtained by using the trigonometric identity and the fundamental trigonometric limit.
 
 No use of L'Hôpital's rule is necessary.
